@@ -143,8 +143,8 @@ version_6/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/maitri-ai.git
-cd maitri-ai
+git clone https://github.com/Neithal07/Maitri_AI.git
+cd Maitri_AI
 ```
 
 ### 2. Create a virtual environment (recommended)
